@@ -16,4 +16,6 @@ Standalone Node.js content integrity verifier for Lens and Protocol capsules.
 
 Engineering baseline, not a production deployment.
 
-Official project domain: [qevane.com](https://qevane.com) (hosting configuration pending).
+Official project domain: [qevane.com](https://qevane.com).
+
+[Developer portal source](https://github.com/tryqevanedevs/Qevane-docs) · Intended hostname: `docs.qevane.com` (activation pending).
