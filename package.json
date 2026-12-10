@@ -1,6 +1,6 @@
 {
   "name": "@qevane/verifier",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "exports": "./src/index.js",
@@ -9,7 +9,7 @@
     "test": "node --test"
   },
   "dependencies": {
-    "@qevane/core": "git+https://github.com/tryqevanedevs/Qevane-core.git#d59d445682e07ee1d0a88b0cfcc0d5b7cea2d92c"
+    "@qevane/core": "git+https://github.com/tryqevanedevs/Qevane-core.git#db6c0098f62f268c750d66413ae278a2007cc0d6"
   },
   "engines": {
     "node": ">=20"
